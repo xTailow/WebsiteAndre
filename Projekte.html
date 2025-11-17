@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link rel="stylesheet" href="Burgermenufornow.css" href="https://fonts.googleapis.com/css?family=Darker+Grotesque:300,400,600,700&amp;display=swap" rel="stylesheet" media="screen"> <!--css file name here -->
+        
+    </head>
+
+    <body class="GitarreBody">
+      <!--    Made by Erik Terwan, geklaut von André   -->
+        <nav role="navigation">
+          <div id="menuToggle">
+            <!--
+            A fake / hidden checkbox is used as click reciever,
+            so you can use the :checked selector on it.
+            -->
+            <input type="checkbox" id="menuCheckbox" />
+            
+            <!--
+            Some spans to act as a hamburger.
+            
+            They are acting like a real hamburger,
+            not that McDonalds stuff.
+            -->
+            <span></span>
+            <span></span>
+            <span></span>
+            
+            <!--
+            Too bad the menu has to be inside of the button
+            but hey, it's pure CSS magic.
+            -->
+            <ul id="menu">
+              <!-- 
+              We can use a label here to close upon click (when doing same page navigation), this
+              does require a slight bit of JS.
+              -->
+              <li>
+                <a href="index.html">
+                  <label for="menuCheckbox" onclick="this.parentNode.click();">Home</label>
+                </a>
+              </li>
+              <li>
+                <a href="GitarreWebsite.html">
+                  <label for="menuCheckbox" onclick="this.parentNode.click();">Musik</label>
+                </a>
+              </li>
+
+              <li>
+                <a href="GamingWebsite.html">
+                  <label for="menuCheckbox" onclick="this.parentNode.click();">Gaming</label>
+                </a>
+              </li>
+              
+              <li>
+                <a href="Projekte.html">
+                  <label for="menuCheckbox" onclick="this.parentNode.click();">Projekte</label>
+                </a>
+              </li>
+              <!-- These just close the menu -->
+              
+            <li><label for="menuCheckbox"><a href="AboutPageWebsite.html">Contact & Info</a></label></li>
+              <!-- Or just use regular URLs -->
+              
+            </ul>
+          </div>
+        </nav>
+
+
+    <main id="mainID" class="GitarreMain">
+  <h1 id="h1Websitemain">Projekte (classes umbenennen hat die Seite kaputt gemacht, Code durchschauen)</h1>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis massa eros, commodo in auctor eget, condimentum et velit. Curabitur sit amet rhoncus augue. Sed sed turpis at tortor hendrerit feugiat eget et enim. Curabitur velit neque, pretium eu lacinia et, euismod et diam. Nunc eget ullamcorper lectus. Ut feugiat arcu id leo elementum, eu tincidunt ex imperdiet. Etiam at volutpat enim. Donec porta velit a scelerisque congue. Vestibulum eu sem mauris. Morbi quis lacinia purus, vitae dictum mauris. Nunc elementum eget dolor at finibus. Nullam at iaculis est.</p>
+    
+  <h2>Gitarre</h2>
+  
+
+  <div>
+    <div class="FlexProjekteBox">
+        <div class="FlexProjekteItem"> 
+          <table cellspacing="5" cellpadding="20">
+            <tr>
+                <td><img src="C:\Users\deyer\Desktop\ADA HTML\Website\GitarreKlassisch.jpg" width="225px" height="300px"></td><td><h2>Klassische Gitarre</h2><p>Seit 2012, spiele ich an der Städtischen Musikschule Ludwigshafen klassische Gitarre (Lehrer Harald Kühn). Währendessen besuchte ich auch das Gitarren-Orchester (LuGo Advanced) der Musikschule und nam an Duo's teil <br> Aktuelle Lieder: Chara - Baden Power, ........</p></td> 
+            </tr>
+              
+           </table>
+        </div>
+   
+      </div>
+  </div>
+  
+  
+  <div>
+    <div class="FlexProjekteBox">
+        <div class="FlexProjekteItem"> 
+          <table cellspacing="5" cellpadding="20">
+            <tr>
+                <td><img src="C:\Users\deyer\Desktop\ADA HTML\Website\GitarreE.jpg" width="225px" height="300px"></td><td><h2>E-Gitarre</h2><p>Seit ca. 2021, spiele ich ab und an auch E-Gitarre. Ich nahm 2 Monate lang E-Gitarren-Unterricht, wonach ich es alleine weiterlernte</p></td> 
+            </tr>
+              
+           </table>
+        </div>
+   
+      </div>
+  </div>
+  <p></p>
+  
+  <h2>Schlagzeug</h2>
+  <div>
+    <div class="FlexProjekteBox">
+        <div class="FlexProjekteItem"> 
+          <table cellspacing="5" cellpadding="20">
+            <tr>
+                <td><img src="C:\Users\deyer\Desktop\ADA HTML\Website\Schlagzeug.jpg" width="400px" height="300px"></td><td><h2>E-Drums</h2><p></p></td> 
+            </tr>
+              
+           </table>
+        </div>
+   
+      </div>
+  </div>
+    
+
+
+
+</main>
+
+    </body>
+<footer id="footerID" class="footerGitarre">
+    <div class="footerflexGitarre">
+        <div class="footeritemGitarre"><a href="mailto:deyerlingandre@gmail.com">E-mail</a></div>
+
+        <div class="footeritemGitarre"><a href="C:\Users\deyer\Desktop\ADA HTML\Lebenslauf\LebenslaufAndreDeyerlingAusprobiern.html" target="_blank"> Lebenslauf</a></div>
+        <div class="footeritemGitarre"><a href="AboutPageWebsite.html"> Contact</a></div>
+    </div>
+</footer>
+</html>

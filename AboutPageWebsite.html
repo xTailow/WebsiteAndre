@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css?family=Darker+Grotesque:300,400,600,700&amp;display=swap" rel="stylesheet" media="screen">
+        <link rel="stylesheet" href="Burgermenufornow.css" href="https://fonts.googleapis.com/css?family=Darker+Grotesque:300,400,600,700&amp;display=swap" rel="stylesheet" media="screen"> <!--css file name here -->
+        
+    </head>
+
+    <body class="InfoBody">
+      <!--    Made by Erik Terwan, geklaut von André   -->
+
+      <nav role="navigation">
+        <div id="menuToggle">
+          <!--
+          A fake / hidden checkbox is used as click reciever,
+          so you can use the :checked selector on it.
+          -->
+          <input type="checkbox" id="menuCheckbox" />
+      
+          <span></span>
+          <span></span>
+          <span></span>
+          
+          <!--
+          Too bad the menu has to be inside of the button
+          but hey, it's pure CSS magic.
+          -->
+          <ul id="menu">
+            <!-- 
+            We can use a label here to close upon click (when doing same page navigation), this
+            does require a slight bit of JS.
+            -->
+            <li>
+              <a href="index.html">
+                <label for="menuCheckbox" onclick="this.parentNode.click();">Home</label>
+              </a>
+            </li>
+            <li>
+              <a href="GitarreWebsite.html">
+                <label for="menuCheckbox" onclick="this.parentNode.click();">Musik</label>
+              </a>
+            </li>
+
+            <li>
+              <a href="GamingWebsite.html">
+                <label for="menuCheckbox" onclick="this.parentNode.click();">Gaming</label>
+              </a>
+            </li>
+            
+            <li>
+              <a href="Projekte.html">
+                <label for="menuCheckbox" onclick="this.parentNode.click();">Projekte</label>
+              </a>
+            </li>
+            <!-- These just close the menu -->
+            
+          <li><label for="menuCheckbox"><a href="AboutPageWebsite.html">Contact & Info</a></label></li>
+            
+            <!-- Or just use regular URLs -->
+           
+          </ul>
+        </div>
+      </nav>
+
+
+
+    <main id="mainID" class="InfoMain">
+        <div class="FlexContactBox">
+            <div class="FlexContactItem"><h1 class="tilte">Contact & Info</h1>
+                <table cellspacing="2" cellpadding="5">
+                    <tr>
+                        <td><b>Vor- und Zuname:</b></td><td>André Patrick Deyerling</td> 
+                    </tr>
+        
+                    <tr>
+                        <td><b>Geburtsdatum/ - Ort:</th><td>10.02.2006 Ludwigshafen am Rhein</td>
+                    </tr>
+        
+                    <tr>
+                            <td><b>Adresse:</th><td>Mecklenburgerstr. 12</td>
+                    </tr>
+                        
+                    <tr>
+                            <td><b>Telefon:</th><td>+49 1578 7954105</td>
+                        </tr>
+                        <tr>
+                            <td><b>E-Mail:</th><td>andre.deyerling.arbeit@gmail.com</td>
+                        </tr>
+                        
+                       
+                </table>
+            
+            </div>
+
+
+            <div class="FlexContactItem2">
+                 <div class="flip-container">
+                    <div class="flipper">
+
+                        <div class="front">
+                            <img class="img-rotate" src="AndreNormal.png" width="200" height="200">
+                        </div>
+
+                    <div class="back">
+                        <img class="img-rotate" src="AndreNichtNormal.png" width="200" height="200">
+                    </div>
+            
+                </div>
+            </div></div>
+
+        </div>
+
+
+
+</main>
+
+    </body>
+<footer id="footerID" class="footerInfo">
+    <div class="footerflexInfo">
+        <div class="footeritemInfo"><a href="mailto:deyerlingandre@gmail.com">E-mail</a></div>
+
+        <div class="footeritemInfo"><a href="C:\Users\deyer\Desktop\ADA HTML\Lebenslauf\LebenslaufAndreDeyerlingAusprobiern.html"> Lebenslauf</a></div>
+        <div class="footeritemInfo"><a href="AboutPageWebsite.html"> Contact</a></div>
+    </div>
+</footer>
+</html>
